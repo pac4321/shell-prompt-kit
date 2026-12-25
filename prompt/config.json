@@ -1,0 +1,15 @@
+{
+  "order": "exit,user,path,git",
+  "show_exit_zero": "false",
+  "git_branch_max": "24",
+  "separator": " ",
+  "prompt_symbol": "$",
+  "color_exit_ok": "32",
+  "color_exit_fail": "31",
+  "color_user": "36",
+  "color_host": "35",
+  "color_path": "34",
+  "color_git": "33",
+  "color_time": "90",
+  "color_reset": "0"
+}
